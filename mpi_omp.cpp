@@ -3,8 +3,9 @@
 //
 // version 3, pure MPI (1 thread in every process):
 //   mpirun -x OMP_NUM_THREADS=1 --hostfile hosts -np 4 ~/taxi/mpi_omp ~/taxi/train.csv
-// version 4, MPI + OpenMP (1 process per node, 2 threads in each):
-//   mpirun -x OMP_NUM_THREADS=2 --hostfile hosts -np 4 ~/taxi/mpi_omp ~/taxi/train.csv
+// version 4, MPI + OpenMP (1 process per node, 2 threads in each;
+// --bind-to none lets both threads use both cores of a node):
+//   mpirun --bind-to none -x OMP_NUM_THREADS=2 --hostfile hosts -np 4 ~/taxi/mpi_omp ~/taxi/train.csv
 //
 // The file must be at the same path on every node.
 #include <mpi.h>
