@@ -1,0 +1,3 @@
+hybrid 1 x 2 thr     read=0.261  compute=0.659   (compute runs: 0.818 0.747 0.569 0.578 0.585)
+hybrid 2 x 2 thr     read=0.347  compute=0.348   (compute runs: 0.332 0.331 0.338 0.359 0.379)
+hybrid 4 x 2 thr     read=0.820  compute=0.207   (compute runs: 0.216 0.207 0.201 0.209 0.203)
